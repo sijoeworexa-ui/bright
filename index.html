@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bright School</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <!-- Header Navigation -->
+    <header>
+        <nav class="navbar">
+            <div class="logo-container">
+                <span class="logo-icon">📚</span>
+                <div class="logo-text">
+                    <h1 class="logo">Bright School</h1>
+                    <p class="tagline">Where Learning Shines</p>
+                </div>
+            </div>
+            
+            <button class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#programs" class="nav-link">Programs</a></li>
+                <li><a href="#admission" class="nav-link">Admission</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+  <div class="hero" id="home">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <h1>Good Start for Your Future</h1>
+      <p>Nurturing young minds through quality education and personalized care</p>
+      <div class="hero-buttons">
+        <a href="#admission" class="btn btn-primary">Enroll Now</a>
+        <a href="#programs" class="btn btn-secondary">Learn More</a>
+      </div>
+    </div>
+  </div>
+     
+<section class="programms" id="programs">
+    <div class="programs-header">
+        <h1>Our Programs</h1>
+        <p>Discover the perfect learning journey for your child</p>
+    </div>
+    
+    <div class="programs-grid">
+        <div class="program-card">
+            <div class="card-image" style="background-image: url('image/grid-3.jpg');">
+                <div class="card-overlay"></div>
+                <div class="card-badge">Ages 2-3</div>
+            </div>
+            <div class="card-content">
+                <h3>Playgroup</h3>
+                <p>A fun and nurturing environment where young children explore, learn through play, and develop basic social, motor, and communication skills in a safe setting.</p>
+                <div class="card-footer">
+                    <ul class="features">
+                        <li>✓ Play-based learning</li>
+                        <li>✓ Social development</li>
+                        <li>✓ Creative exploration</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="program-card">
+            <div class="card-image" style="background-image: url('image/grid-2.jpg');">
+                <div class="card-overlay"></div>
+                <div class="card-badge">Ages 3-4</div>
+            </div>
+            <div class="card-content">
+                <h3>Nursery</h3>
+                <p>A structured environment where children begin learning foundational skills with focus on language, numbers, and creative activities while building confidence and independence.</p>
+                <div class="card-footer">
+                    <ul class="features">
+                        <li>✓ Language skills</li>
+                        <li>✓ Numeracy foundation</li>
+                        <li>✓ Creative activities</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="program-card">
+            <div class="card-image" style="background-image: url('image/grid-1.jpg');">
+                <div class="card-overlay"></div>
+                <div class="card-badge">Ages 4-5</div>
+            </div>
+            <div class="card-content">
+                <h3>Junior KG</h3>
+                <p>Prepares children for formal schooling with engaging lessons that strengthen reading, writing, and basic math skills through interactive and fun learning activities.</p>
+                <div class="card-footer">
+                    <ul class="features">
+                        <li>✓ Reading & writing</li>
+                        <li>✓ Math skills</li>
+                        <li>✓ School readiness</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="admission" id="admission">
+    <div class="admission-container">
+        <div class="admission-content">
+            <div class="admission-header">
+                <h1>Bright School Admissions</h1>
+                <p>Admissions Open for 2025-26</p>
+                <h2>Enquire Now</h2>
+            </div>
+
+            <div class="admission-steps">
+                <div class="step-item">
+                    <div class="step-number">1</div>
+                    <p>Fill the School Admission Inquiry Form on the Website</p>
+                </div>
+                <div class="step-item">
+                    <div class="step-number">2</div>
+                    <p>We will invite you to the nearest Bright School</p>
+                </div>
+                <div class="step-item">
+                    <div class="step-number">3</div>
+                    <p>Visit the School for Campus Tour</p>
+                </div>
+                <div class="step-item">
+                    <div class="step-number">4</div>
+                    <p>Join the Bright School Family</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="admission-form-container">
+            <h3>Enquire Now</h3>
+            <form class="admission-form" id="admissionForm">
+                <input type="text" placeholder="Full Name*" name="name" required>
+                
+                <input type="email" placeholder="Email*" name="email" required>
+                
+                <input type="tel" placeholder="Phone Number*" name="phone" required>
+                
+                <input type="text" placeholder="Address" name="address">
+                
+                <textarea placeholder="Description (Tell us about your child and learning goals)" name="description" rows="4"></textarea>
+
+                <button type="submit" class="submit-btn">Submit</button>
+            </form>
+            
+            <div class="thank-you-message" id="thankYouMessage" style="display: none;">
+                <div class="thank-you-content">
+                    <h3>Thank You! 🎉</h3>
+                    <p>Your inquiry has been received successfully.</p>
+                    <p>We will contact you soon at the provided phone number and email.</p>
+                    <p>Welcome to Bright School Family!</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Decorative wave shapes -->
+    <div class="admission-waves">
+        <svg viewBox="0 0 1440 120" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M0,64 Q360,0 720,64 T1440,64 L1440,120 L0,120 Z" fill="rgba(251,191,36,0.1)"/>
+        </svg>
+    </div>
+</section>
+
+<section class="contact" id="contact">
+    <div class="contact-header">
+        <h1>Get In Touch</h1>
+        <p>We'd love to hear from you. Contact us today!</p>
+    </div>
+
+    <div class="contact-container">
+        <!-- Left Side - Contact Information -->
+        <div class="contact-info">
+            <div class="contact-card">
+                <div class="contact-icon">📍</div>
+                <h3>Location</h3>
+                <p>Windsor, 801, 8th Floor,<br>Manipada Rd, Kalina,<br>Santacruz East,<br>Mumbai, Maharashtra 400098</p>
+            </div>
+
+            <div class="contact-card">
+                <div class="contact-icon">📞</div>
+                <h3>Phone</h3>
+                <p>Toll Free: <a href="tel:1800210868">1800 210 868</a></p>
+                <p>Mobile: <a href="tel:+919876543210">+91 98765 43210</a></p>
+                <p class="timing">Monday to Friday<br>9:00 AM - 5:30 PM</p>
+            </div>
+
+            <div class="contact-card">
+                <div class="contact-icon">✉️</div>
+                <h3>Email</h3>
+                <p><a href="mailto:info@brightschool.com">info@brightschool.com</a></p>
+                <p><a href="mailto:admissions@brightschool.com">admissions@brightschool.com</a></p>
+                <p><a href="mailto:support@brightschool.com">support@brightschool.com</a></p>
+            </div>
+
+            <div class="contact-card">
+                <div class="contact-icon">🕐</div>
+                <h3>Office Hours</h3>
+                <p>Monday - Friday: 9:00 AM - 5:30 PM</p>
+                <p>Saturday: 10:00 AM - 2:00 PM</p>
+                <p>Sunday: Closed</p>
+            </div>
+        </div>
+
+        <!-- Right Side - Map -->
+        <div class="contact-map-container">
+            <div class="contact-map">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3771.3784395563817!2d72.82905!3d19.066212!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7c9f3d4f4f4f5%3A0x8f5c3b3c3b3c3b3c!2sWindsor%2C%20801%2C%208th%20Floor%2C%20Manipada%20Rd%2C%20Kalina%2C%20Santacruz%20East%2C%20Mumbai!5e0!3m2!1sen!2sin!4v1234567890" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- Footer -->
+<footer>
+    <div class="footer-wrapper">
+        <div class="footer-top">
+            <div class="footer-section footer-brand">
+                <div class="footer-logo">
+                    <span class="footer-logo-icon">📚</span>
+                    <h3>Bright School</h3>
+                </div>
+                <p class="footer-tagline">Building bright futures, one child at a time</p>
+                <div class="social-links">
+                    <a href="#" class="social-icon" title="Facebook">f</a>
+                    <a href="#" class="social-icon" title="Twitter">𝕏</a>
+                    <a href="#" class="social-icon" title="Instagram">📷</a>
+                    <a href="#" class="social-icon" title="LinkedIn">in</a>
+                </div>
+            </div>
+
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul class="footer-menu">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#programs">Our Programs</a></li>
+                    <li><a href="#admission">Admissions</a></li>
+                    <li><a href="#contact">Contact Us</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4>Programs</h4>
+                <ul class="footer-menu">
+                    <li><a href="#programs">Playgroup</a></li>
+                    <li><a href="#programs">Nursery</a></li>
+                    <li><a href="#programs">Junior KG</a></li>
+                    <li><a href="#programs">Curriculum</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4>Get In Touch</h4>
+                <div class="footer-contact">
+                    <p><strong>Email:</strong> <a href="mailto:info@brightschool.com">info@brightschool.com</a></p>
+                    <p><strong>Phone:</strong> <a href="tel:+919876543210">+91 98765 43210</a></p>
+                    <p><strong>Address:</strong> Bright School, Education Lane, New Delhi</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-divider"></div>
+
+        <div class="footer-bottom">
+            <div class="footer-copyright">
+                <p>&copy; 2025 Bright School. All rights reserved.</p>
+            </div>
+            <div class="footer-policies">
+                <a href="#">Privacy Policy</a>
+                <span class="separator">•</span>
+                <a href="#">Terms of Service</a>
+                <span class="separator">•</span>
+                <a href="#">Cookie Policy</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer Decoration -->
+    <div class="footer-decoration"></div>
+</footer>
+
+<script>
+    // Mobile Menu Toggle
+    const menuToggle = document.getElementById('menuToggle');
+    const navLinks = document.getElementById('navLinks');
+
+    menuToggle.addEventListener('click', function() {
+        menuToggle.classList.toggle('active');
+        navLinks.classList.toggle('active');
+    });
+
+    // Close menu when a link is clicked
+    document.querySelectorAll('.nav-link').forEach(link => {
+        link.addEventListener('click', function() {
+            menuToggle.classList.remove('active');
+            navLinks.classList.remove('active');
+        });
+    });
+
+    // Admission Form Submission Handler
+    const admissionForm = document.getElementById('admissionForm');
+    const thankYouMessage = document.getElementById('thankYouMessage');
+
+    if (admissionForm) {
+        admissionForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+
+            // Get form data
+            const formData = new FormData(admissionForm);
+            const data = {
+                name: formData.get('name'),
+                email: formData.get('email'),
+                phone: formData.get('phone'),
+                address: formData.get('address'),
+                description: formData.get('description'),
+                timestamp: new Date().toLocaleString()
+            };
+
+            // Log the data (in a real application, you would send this to a server)
+            console.log('Admission Form Data:', data);
+
+            // Hide the form
+            admissionForm.style.display = 'none';
+
+            // Show thank you message
+            thankYouMessage.style.display = 'block';
+
+            // Optional: Reset form after a delay
+            setTimeout(function() {
+                admissionForm.reset();
+                admissionForm.style.display = 'flex';
+                thankYouMessage.style.display = 'none';
+            }, 5000);
+        });
+    }
+</script>
+</script>
+
+</body>
+</html>
+
+
+    
+       
+ </body>
+
+</html>
+
+
